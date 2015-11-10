@@ -1,7 +1,7 @@
 # Install
 ## Install from source files
-Download source files from github \n
-`git clone https://github.com/bigorc/orchestra.git`
-`cd orchestra`
-`bin/orchestra-server start`
-You are ready to go
+Download source files from github<br />
+`git clone https://github.com/bigorc/orchestra.git`<br />
+`cd orchestra`<br />
+`bin/orchestra-server start`<br />
+You are ready to go<br />
