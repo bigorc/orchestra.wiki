@@ -27,3 +27,12 @@ Orchestra uses a customized zookeeper authentication provider. Before you start 
 `cp dist/lib/auth-provider.jar $zookeeper_lib_dir`<br/>
 `cp lib/httpclient-4.3.5.jar $zookeeper_lib_dir`<br/>
 `cp lib/shiro-core-1.2.3.jar $zookeeper_lib_dir`<br/>
+## Install orchestra client
+Build orchestra client jar file<br/>
+`ant client-jar`<br/>
+Copy orchestra client jar file to the orchestra client host.<br/>
+`scp dist/orchestra-client.jar $orchestra_client:`<br/>
+Logon to the orchestra client host, and<br/>
+`apt-get install jsvc openjdk-7-jre`<br/>
+`dpkg -i orchestra-client.jar`<br/>
+`service orchestra-client start`<br/>
