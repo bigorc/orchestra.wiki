@@ -13,7 +13,7 @@ Right now orchestra only supports ubuntu. You can type<br/>
 and <br/>
 `apt-get install jsvc openjdk-7-jre`<br/>
 `dpkg -i dist/orchestra.deb`<br/>
-# Quickstart
+# Getting started
 ## Start orchestra server
 `bin/orchestra-server` or if you installed orchestra from the deb packages,<br/>
 `cp /etc/orchestra/server.conf.example /etc/orchestra/server.conf`<br/>
