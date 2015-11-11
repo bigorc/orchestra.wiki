@@ -37,5 +37,6 @@ Logon to the orchestra client host, and<br/>
 `apt-get install jsvc openjdk-7-jre`<br/>
 `dpkg -i orchestra-client.jar`<br/>
 ### Install orchestra client
-`orchestra client install`
+`cp /etc/orchestra/client.conf.example /etc/orchestra/client.conf`<br/>
+`orchestra client install`<br/>
 `service orchestra-client start`<br/>
