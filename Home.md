@@ -19,6 +19,6 @@ and <br/>
 `service orchestra-server start` 
 ## Start zookeeper server
 The version of zookeeper server has to be 3.5.1 or above.<br/>
-Orchestra uses a customized zookeeper authentication provider.<br/>
+Orchestra uses a customized zookeeper authentication provider. Before you start zookeeper server, you have to copy the provider's jar and its dependent jar files to zookeeper's lib directory.<br/>
 `ant auth-jar`<br/>
 `cp dist/lib/auth-provider.jar $zookeeper_lib_dir`<br/>
