@@ -3,6 +3,12 @@
 Download source files from github<br />
 `git clone https://github.com/bigorc/orchestra.git`<br />
 `cd orchestra`<br />
+Compile the project
 `ant compile`<br />
 `bin/orchestra-server`<br />
 You are ready to go<br />
+## Install from packages
+Right now orchestra only supports ubuntu. You can type<br/>
+`ant package`<br/>
+and <br/>
+`dpkg -i dist/orchestra.deb`<br/>
