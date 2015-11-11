@@ -14,3 +14,6 @@ and <br/>
 `apt-get install jsvc openjdk-7-jre`<br/>
 `dpkg -i dist/orchestra.deb`<br/>
 # Quickstart
+## Start orchestra server
+`bin/orchestra-server` or if you installed orchestra from the deb packages,<br/>
+`service orchestra-server start` 
