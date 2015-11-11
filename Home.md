@@ -9,6 +9,6 @@ Compile the project
 You are ready to go<br />
 ## Install from packages
 Right now orchestra only supports ubuntu. You can type<br/>
-`ant package`<br/>
+`ant compile package`<br/>
 and <br/>
 `dpkg -i dist/orchestra.deb`<br/>
