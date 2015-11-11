@@ -17,3 +17,4 @@ and <br/>
 ## Start orchestra server
 `bin/orchestra-server` or if you installed orchestra from the deb packages,<br/>
 `service orchestra-server start` 
+## Start zookeeper server
