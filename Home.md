@@ -16,6 +16,7 @@ and <br/>
 # Quickstart
 ## Start orchestra server
 `bin/orchestra-server` or if you installed orchestra from the deb packages,<br/>
+`cp /etc/orchestra/server.conf.example /etc/orchestra/server.conf`<br/>
 `service orchestra-server start` 
 ## Start zookeeper server
 The version of zookeeper server has to be 3.5.1 or above. You can get it from here<br/>
