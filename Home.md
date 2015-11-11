@@ -18,7 +18,8 @@ and <br/>
 `bin/orchestra-server` or if you installed orchestra from the deb packages,<br/>
 `service orchestra-server start` 
 ## Start zookeeper server
-The version of zookeeper server has to be 3.5.1 or above.<br/>
+The version of zookeeper server has to be 3.5.1 or above. You can get it from here<br/>
+[zookeeper-3.5.1-alpha](http://zookeeper.apache.org/doc/r3.5.1-alpha/)
 Orchestra uses a customized zookeeper authentication provider. Before you start zookeeper server, you have to copy the provider's jar and its dependent jar files to zookeeper's lib directory.<br/>
 `ant auth-jar`<br/>
 `cp dist/lib/auth-provider.jar $zookeeper_lib_dir`<br/>
