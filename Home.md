@@ -1,3 +1,5 @@
+# Introduction
+Orchestra intend to be a secure and reliable cloud orchestration framework. It uses zookeeper to coordinate operations of a distributed cloud environment. The communication between orchestra hosts, including the zookeeper server, are all secured by SSL.
 # Installation Guide
 ## Install from source files
 Download source files from github<br />
@@ -6,12 +8,11 @@ Download source files from github<br />
 Compile the project
 `ant compile`<br />
 `bin/orchestra-server`<br />
-You are ready to go<br />
 ## Install from packages
 Right now orchestra only supports ubuntu. You can type<br/>
 `ant compile package`<br/>
 and <br/>
-`apt-get install jsvc openjdk-7-jre`<br/>
+`apt-get install jsvc openjdk-7-jre ntp`<br/>
 `dpkg -i dist/orchestra.deb`<br/>
 # Getting started
 ## Start orchestra server
