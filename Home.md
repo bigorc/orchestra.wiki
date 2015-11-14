@@ -1,5 +1,5 @@
 # Introduction
-Orchestra intend to be a secure and reliable cloud orchestration framework. It uses zookeeper to coordinate operations of a distributed cloud environment. The communication between orchestra hosts, including the zookeeper server, are all secured by SSL.
+Orchestra intends to be a secure and reliable cloud orchestration framework. It uses zookeeper to coordinate operations of a distributed cloud environment. The communication between orchestra hosts, including the zookeeper server, are all secured by SSL.
 # Installation Guide
 ## Install from source files
 Download source files from github<br />
