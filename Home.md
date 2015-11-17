@@ -27,13 +27,15 @@ The next step is to compile orchesra's customized zookeeper authentication provi
 ### Start client
 `bin/orchestra client install`<br/>
 `bin/orchestra start-daemons`<br/>
+# Quick Start
+## Hello World!
 ## Install from packages
 Right now orchestra only supports ubuntu. You can type<br/>
 `ant compile package`<br/>
 and <br/>
 `apt-get install jsvc openjdk-7-jre ntp`<br/>
 `dpkg -i dist/orchestra.deb`<br/>
-# Getting started
+
 ## Start orchestra server
 `bin/orchestra-server` or if you installed orchestra from the deb packages,<br/>
 `cp /etc/orchestra/server.conf.example /etc/orchestra/server.conf`<br/>
