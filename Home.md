@@ -6,6 +6,7 @@ Orchestra intends to be a secure and reliable cloud orchestration framework. It 
 Download source files from github<br />
 `git clone https://github.com/bigorc/orchestra.git`<br />
 `cd orchestra`<br />
+<br />
 Compile the project<br/>
 `ant compile`<br />
 ### Start zookeeper server
