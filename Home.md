@@ -9,10 +9,12 @@ Download source files from github<br />
 Compile the project<br/>
 `ant compile`<br />
 ### Start zookeeper server
-Orchestra use ssl to secure communication between orchestra hosts(servers and clients) and zookeeper servers. The version of zookeeper server has to be 3.5.1 or above. You can get it from here<br/>
-[zookeeper-3.5.1-alpha](http://zookeeper.apache.org/doc/r3.5.1-alpha/)<br/>
+Orchestra uses ssl to secure communication between orchestra hosts(servers and clients) and zookeeper servers. The version of zookeeper server has to be 3.5.1 or above. You can get it from here. <br/>
+[zookeeper-3.5.1-alpha](http://zookeeper.apache.org/doc/r3.5.1-alpha/)<br/> 
+The zookeeper servers have to be set up according to the <br/>
+[Zookeeper SSL User Guide](https://cwiki.apache.org/confluence/display/ZOOKEEPER/ZooKeeper+SSL+User+Guide)<br/>
 <br/>
-Orchestra uses a customized zookeeper authentication provider. Before you start zookeeper server, you have to copy the provider's jar and its dependent jar files to zookeeper's lib directory.<br/>
+The next step is to compile orchesra's customized zookeeper authentication provider, and copy the provider's jar and its dependent jar files to zookeeper's lib directory.<br/>
 `ant auth-jar`<br/>
 `cp dist/lib/auth-provider.jar $zookeeper_lib_dir`<br/>
 `cp lib/httpclient-4.3.5.jar $zookeeper_lib_dir`<br/>
