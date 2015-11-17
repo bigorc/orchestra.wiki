@@ -2,15 +2,14 @@
 Orchestra intends to be a secure and reliable cloud orchestration framework. It uses zookeeper to coordinate operations of a distributed cloud environment. The communication between orchestra hosts, including the zookeeper server, are all secured by SSL.
 # Installation Guide
 ## Install from source files
+### Download and compile source files
 Download source files from github<br />
 `git clone https://github.com/bigorc/orchestra.git`<br />
 `cd orchestra`<br />
 Compile the project<br/>
 `ant compile`<br />
-### Start server
-`bin/orchestra-server`<br />
 ### Start zookeeper server
-The version of zookeeper server has to be 3.5.1 or above. You can get it from here<br/>
+Orchestra use ssl to secure communication between orchestra hosts(servers and clients) and zookeeper servers. The version of zookeeper server has to be 3.5.1 or above. You can get it from here<br/>
 [zookeeper-3.5.1-alpha](http://zookeeper.apache.org/doc/r3.5.1-alpha/)<br/>
 <br/>
 Orchestra uses a customized zookeeper authentication provider. Before you start zookeeper server, you have to copy the provider's jar and its dependent jar files to zookeeper's lib directory.<br/>
@@ -18,6 +17,8 @@ Orchestra uses a customized zookeeper authentication provider. Before you start 
 `cp dist/lib/auth-provider.jar $zookeeper_lib_dir`<br/>
 `cp lib/httpclient-4.3.5.jar $zookeeper_lib_dir`<br/>
 `cp lib/shiro-core-1.2.3.jar $zookeeper_lib_dir`<br/>
+### Start server
+`bin/orchestra-server`<br />
 ### Start client
 `bin/orchestra client install`<br/>
 `bin/orchestra start-daemons`<br/>
