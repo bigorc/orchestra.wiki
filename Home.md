@@ -5,9 +5,22 @@ Orchestra intends to be a secure and reliable cloud orchestration framework. It 
 Download source files from github<br />
 `git clone https://github.com/bigorc/orchestra.git`<br />
 `cd orchestra`<br />
-Compile the project
+Compile the project<br/>
 `ant compile`<br />
+### Start server
 `bin/orchestra-server`<br />
+### Start zookeeper server
+The version of zookeeper server has to be 3.5.1 or above. You can get it from here<br/>
+[zookeeper-3.5.1-alpha](http://zookeeper.apache.org/doc/r3.5.1-alpha/)<br/>
+<br/>
+Orchestra uses a customized zookeeper authentication provider. Before you start zookeeper server, you have to copy the provider's jar and its dependent jar files to zookeeper's lib directory.<br/>
+`ant auth-jar`<br/>
+`cp dist/lib/auth-provider.jar $zookeeper_lib_dir`<br/>
+`cp lib/httpclient-4.3.5.jar $zookeeper_lib_dir`<br/>
+`cp lib/shiro-core-1.2.3.jar $zookeeper_lib_dir`<br/>
+### Start client
+`bin/orchestra client install`<br/>
+`bin/orchestra start-daemons`<br/>
 ## Install from packages
 Right now orchestra only supports ubuntu. You can type<br/>
 `ant compile package`<br/>
@@ -19,15 +32,7 @@ and <br/>
 `bin/orchestra-server` or if you installed orchestra from the deb packages,<br/>
 `cp /etc/orchestra/server.conf.example /etc/orchestra/server.conf`<br/>
 `service orchestra-server start` 
-## Start zookeeper server
-The version of zookeeper server has to be 3.5.1 or above. You can get it from here<br/>
-[zookeeper-3.5.1-alpha](http://zookeeper.apache.org/doc/r3.5.1-alpha/)<br/>
-<br/>
-Orchestra uses a customized zookeeper authentication provider. Before you start zookeeper server, you have to copy the provider's jar and its dependent jar files to zookeeper's lib directory.<br/>
-`ant auth-jar`<br/>
-`cp dist/lib/auth-provider.jar $zookeeper_lib_dir`<br/>
-`cp lib/httpclient-4.3.5.jar $zookeeper_lib_dir`<br/>
-`cp lib/shiro-core-1.2.3.jar $zookeeper_lib_dir`<br/>
+
 ## Install orchestra client
 ### Install package
 Build orchestra client jar file<br/>
