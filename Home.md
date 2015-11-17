@@ -19,6 +19,8 @@ The next step is to compile orchesra's customized zookeeper authentication provi
 `cp dist/lib/auth-provider.jar $zookeeper_lib_dir`<br/>
 `cp lib/httpclient-4.3.5.jar $zookeeper_lib_dir`<br/>
 `cp lib/shiro-core-1.2.3.jar $zookeeper_lib_dir`<br/>
+### Install and configure mysql server
+### Install and configure mongodb
 ### Start server
 `bin/orchestra-server`<br />
 ### Start client
