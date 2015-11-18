@@ -48,7 +48,7 @@ Edit conf/server.conf<br/>
 ### Start server
 `bin/orchestra-server`<br />
 ### Start client
-The client configuration file, conf/client.conf, contains the admin password. The default password is admin. You can change it later by running `bin/orchestra user update --password NEW_PASSWORD<br/>
+The client configuration file, conf/client.conf, contains the admin password. The default password is admin. You can change it later by running `bin/orchestra user update --password NEW_PASSWORD`<br/>
 <br/>
 Before starting the orchestra client, certificates ,apikeys and client db account have to be generated and installed on the client host. Zookeeper watchers and dirs have to be created on zookeeper servers. These are all done by the install command.<br/>
 `bin/orchestra client install`<br/>
