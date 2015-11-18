@@ -31,7 +31,20 @@ Create orchestra database and users on mysql.<br/>
 <br/>
 Import initial schema and data.<br/>
 `mysql -uorchestra -porchestra orchestra < db/orchestra.sql`<br/>
+
+Edit conf/server.conf<br/>
+`mysql.username = orchestra`<br/>
+`mysql.password = orchestra`<br/>
+`mysql.url = jdbc:mysql://localhost:3306/orchestra`<br/>
 ### Configure mongodb
+Edit db/mongodb.sh to change mongodb user and password. Then add authentication to orchestra database in Mongodb<br/>
+`bash db/mongodb.sh`<br/>
+<br/>
+Edit conf/server.conf<br/>
+`mongodb.host=$mongodb_host`<br/>
+`mongodb.port=$mongodb_port`<br/>
+`mongodb.user=$mongodb_user`<br/>
+`mongodb.password=$mongodb_password`<br/>
 ### Start server
 `bin/orchestra-server`<br />
 ### Start client
