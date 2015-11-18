@@ -8,7 +8,7 @@ Download source files from github<br />
 `cd orchestra`<br />
 <br />
 Some packages are needed to compile and run orchestra.<br/>
-`apt-get install ant openjdk-7-jdk jsvc`<br/>
+`apt-get install ant openjdk-7-jdk jsvc mysql-server mongodb-server`<br/>
 <br/>
 Compile the project<br/>
 `ant compile`<br />
