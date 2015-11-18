@@ -30,8 +30,7 @@ Create orchestra database and users on mysql.<br/>
 `mysql>grant all privileges on orchestra.* to orchestra@localhost identified by 'orchestra';`<br/>
 <br/>
 Import initial schema and data.<br/>
-`mysql -uorchestra -porchestra orchestra < db/schema.sql`<br/>
-`mysql -uorchestra -porchestra orchestra < db/data.sql`<br/>
+`mysql -uorchestra -porchestra orchestra < db/orchestra.sql`<br/>
 ### Configure mongodb
 ### Start server
 `bin/orchestra-server`<br />
