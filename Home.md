@@ -7,7 +7,7 @@ Download source files from github<br />
 `git clone https://github.com/bigorc/orchestra.git`<br />
 `cd orchestra`<br />
 <br />
-Some packages are needed to compile and run orchestra.<br/>
+Some packages are needed to compile and run orchestra. Mysql and Mongodb servers are needed only for the orchestra server.<br/>
 `apt-get install ant openjdk-7-jdk jsvc mysql-server mongodb-server`<br/>
 <br/>
 Compile the project<br/>
