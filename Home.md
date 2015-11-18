@@ -24,11 +24,14 @@ The next step is to compile orchesra's customized zookeeper authentication provi
 `cp lib/httpclient-4.3.5.jar $zookeeper_lib_dir`<br/>
 `cp lib/shiro-core-1.2.3.jar $zookeeper_lib_dir`<br/>
 ### Install and configure mysql server
-Create orchestra database and users.<br/>
-`create database orchestra character set utf8 collate utf8_bin;`
-`grant all privileges on orchestra.* to orchestra@localhost identified by 'orchestra';`
-`mysql -uorchestra -porchestra orchestra < db/schema.sql`
-`mysql -uorchestra -porchestra orchestra < db/data.sql`
+Create orchestra database and users on mysql.<br/>
+`mysql -uroot`<br/>
+`mysql>create database orchestra character set utf8 collate utf8_bin;`<br/>
+`mysql>grant all privileges on orchestra.* to orchestra@localhost identified by 'orchestra';`<br/>
+<br/>
+Import initial schema and data.<br/>
+`mysql -uorchestra -porchestra orchestra < db/schema.sql`<br/>
+`mysql -uorchestra -porchestra orchestra < db/data.sql`<br/>
 ### Install and configure mongodb
 ### Start server
 `bin/orchestra-server`<br />
