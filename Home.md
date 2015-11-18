@@ -7,6 +7,9 @@ Download source files from github<br />
 `git clone https://github.com/bigorc/orchestra.git`<br />
 `cd orchestra`<br />
 <br />
+Some packages are needed to compile and run orchestra.<br/>
+`apt-get install ant openjdk-7-jdk jsvc`<br/>
+<br/>
 Compile the project<br/>
 `ant compile`<br />
 ### Start zookeeper server
