@@ -55,3 +55,10 @@ Before starting the orchestra client, certificates ,apikeys and client db accoun
 `bin/orchestra start-daemons`<br/>
 # Quick Start
 ## Hello World!
+Create hello.json with your favorite editor.<br/>
+`{"stateMachine":"cmd", "sm_args": "echo Hello World!"}`<br/>
+<br/>
+Run hello.json with the command,<br/>
+`bin/orchestra ro run hello.json`<br/>
+<br/>
+In orchestra, the hello.json is called a ro, resource object.<br/>
