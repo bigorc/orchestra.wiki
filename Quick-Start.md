@@ -37,4 +37,4 @@ Every _ro_ should have a "type" attribute. If the "type" attribute is ommited, t
 ## Resources and State Machines
 A resource could be a package, a service, a configuration file, a line in a file etc. A _ro_ is used by orchestra to manage resources. A _ro_ should always have a desired state. Orchestra is responsible to bring the resource to the desired state when running ros.<br/>
 <br/>
-A general _ro_ is a kind of _ro_ that uses state machines to manage states. In orchestra, state machines are excutables reside in the _sm_ director.
+General _ros_ are a kind of _ro_ that uses state machines to manage states. In orchestra, state machines are excutables reside in the _sm_ director.
