@@ -5,6 +5,8 @@ Orchestra used apache shiro as the authentication framework. The configuration f
 `bin/orchestra user list`<br/>
 ### Add a user
 `bin/orchestra user create user1 --password $password`<br/>
+### List a single user
+`bin/orchestra user get user1`<br/>
 ### Change the password of a user
 `bin/orchestra user update user1 --password $password`<br/>
 ### Delete a user
