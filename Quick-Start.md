@@ -29,10 +29,12 @@ Create a new _ro_, ntp.json.<br/>
   ]
 }
 ```
-Let's first run this _ro_, then get familiar with the concepts involved.<br/>
+Let's first run this _ro_, then get familiar with concepts involved.<br/>
 `bin/orchestra ro run ntp.json`<br/>
 The ntp.json _ro_ first install package ntp on local machine, then start the ntp service.<br/>
 <br/>
 Every _ro_ should have a "type" attribute. If the "type" attribute is ommited, then it's considered general _ro_. A general _ro_ must have a "stateMachine" attribute.<br/>
 ## Resources and State Machines
-A resource could be a package, a service, a configuration file, a line in a file, or
+A resource could be a package, a service, a configuration file, a line in a file etc. A _ro_ is used by orchestra to manage resources. A _ro_ should always have a desired state. Orchestra is responsible to bring the resource to the desired state when running ros.<br/>
+<br/>
+A general _ro_ is a kind of _ro_ that uses state machines to manage states. In orchestra, state machines are excutables reside in the _sm_ director.
