@@ -15,7 +15,7 @@ You should see something like this,<br/>
 `2015-11-19 15:15:16 INFO  StateMachine:46 - Hello World!`<br/>
 # Remote Hello World!
 Modified the hello.json file to add a client attribute.<br/>
-`"client": "orchestra"`<br/>
+`"client": "$clientname"`<br/>
 The value of client attribute must be the name of an installed client. The name of an installed client is its hostname. The client machine must have been installed through `orchestra client install` command.<br/>
 <br/>
 Run hello.json again.<br/>
