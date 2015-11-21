@@ -38,3 +38,6 @@ Every _ro_ should have a "type" attribute. If the "type" attribute is ommited, t
 A resource could be a package, a service, a configuration file, a line in a file etc. A _ro_ is used by orchestra to manage resources. A _ro_ should always have a desired state. Orchestra is responsible to bring the resource to the desired state when running ros.<br/>
 <br/>
 General _ros_ are a kind of _ro_ that uses state machines to manage states. In orchestra, state machines are excutables reside in the _sm_ director. Right now, they are mostly written in bash, but they could be written in python, ruby, c or any other languages as well. "stateMachine" attribute must be the executable's file name as value. "sm_args" is the arguments, seperated by space, passed to it. "sm_state" is the desired state of the resource.
+## Container
+_Resource objects_ can be nested. The container type of _ro_ is used as a container of other _ros_. The container _ro_ should contain a "resources" attribute. The value of the "resources" attribute should be an array of _ros_.<br/>
+<br/>
