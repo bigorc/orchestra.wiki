@@ -53,15 +53,3 @@ The client configuration file, conf/client.conf, contains the admin password. Th
 Before starting the orchestra client, certificates ,apikeys and client db account have to be generated and installed on the client host. Zookeeper watchers and dirs have to be created on zookeeper servers. These are all done by the install command.<br/>
 `bin/orchestra client install`<br/>
 `bin/orchestra start-daemons`<br/>
-# Quick Start
-## Hello World!
-Create hello.json with your favorite editor.<br/>
-`{"stateMachine":"cmd", "sm_args": "echo Hello World!"}`<br/>
-<br/>
-Run hello.json with the command,<br/>
-`bin/orchestra ro run hello.json`<br/>
-<br/>
-In orchestra, the hello.json is called a ro, resource object.<br/>
-You should see something like,<br/>
-`2015-11-19 15:15:16 INFO  StateMachine:46 - echo Hello World!`<br/>
-`2015-11-19 15:15:16 INFO  StateMachine:46 - Hello World!`<br/>
