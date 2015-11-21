@@ -7,5 +7,9 @@ Run the command line
 The output should be like.<br/>
 `[{"id":1,"username":"admin"}]`<br/>
 ### Add a user
-`bin/orchestra user add user1 --password $password`<br/>
+`bin/orchestra user create user1 --password $password`<br/>
+### Change the password of a user
+`bin/orchestra user update user1 --password $password`<br/>
+### Delete a user
+`bin/orchestra user delete user1`<br/>
 ## client
