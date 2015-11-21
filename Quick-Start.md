@@ -20,10 +20,10 @@ Open stdout.log file on client orchestra.<br/>
 The output should be similar with the local one.
 # Container and Blocking
 Create a new _ro_, ntp.json.<br/>
-`{
-  "type": "container",
-  "resources": [
-    {"stateMachine":"package",  "sm_args": "ntp", "sm_state": "installed", "block": "true"},
-    {"stateMachine":"service",  "sm_args": "ntp", "sm_state": "running"}
-  ]
+`{<br/>
+  "type": "container",<br/>
+  "resources": [<br/>
+    {"stateMachine":"package",  "sm_args": "ntp", "sm_state": "installed", "block": "true"},<br/>
+    {"stateMachine":"service",  "sm_args": "ntp", "sm_state": "running"}<br/>
+  ]<br/>
 }`<br/>
