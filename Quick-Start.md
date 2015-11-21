@@ -1,6 +1,11 @@
 # Hello World!
 Create hello.json with your favorite editor.<br/>
-`{"stateMachine":"cmd", "sm_args": "echo Hello World!"}`<br/>
+```
+{
+  "stateMachine":"cmd",
+  "sm_args": "echo Hello World!"
+}
+```
 <br/>
 In orchestra, the hello.json is called a _resource object_, or ro. Run the _resource object_ with the command,<br/>
 `bin/orchestra ro run hello.json`<br/>
@@ -24,8 +29,17 @@ Create a new _ro_, ntp.json.<br/>
 {
   "type": "container",
   "resources": [
-    {"stateMachine":"package",  "sm_args": "ntp", "sm_state": "installed", "block": "true"},
-    {"stateMachine":"service",  "sm_args": "ntp", "sm_state": "running"}
+    {
+      "stateMachine":"package",
+      "sm_args": "ntp",
+      "sm_state": "installed",
+      "block": "true"
+    },
+    {
+      "stateMachine":"service",
+      "sm_args": "ntp",
+      "sm_state": "running"
+    }
   ]
 }
 ```
