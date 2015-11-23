@@ -7,7 +7,7 @@ Create hello.json with your favorite editor.<br/>
 }
 ```
 <br/>
-In orchestra, the hello.json is called a _resource object_, or ro. Run the _resource object_ with the command,<br/>
+In orchestra, the hello.json is called a **_resource object_**, or **ro**. Run the _resource object_ with the command,<br/>
 `bin/orchestra ro run hello.json`<br/>
 <br/>
 You should see something like this,<br/>
