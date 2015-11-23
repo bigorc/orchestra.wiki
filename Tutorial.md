@@ -3,7 +3,7 @@
 Orchestra used apache shiro as the authentication framework. The configuration file is conf/shiro.ini.<br/> Only users with "admin" role can manage user accounts. Check the conf/client.conf configuration file. You can set "username" and "password" properties. if they are not set in the client.conf file, orchestra will prompt for input.
 ### List users
 `bin/orchestra user list`<br/>
-### Add a user
+### Create a user
 `bin/orchestra user create user1 --password $password`<br/>
 ### List a single user
 `bin/orchestra user get user1`<br/>
@@ -11,4 +11,11 @@ Orchestra used apache shiro as the authentication framework. The configuration f
 `bin/orchestra user update user1 --password $password`<br/>
 ### Delete a user
 `bin/orchestra user delete user1`<br/>
-## client
+## Role Management
+### List roles
+`bin/orchestra role list`
+### Create a role
+Create an "openstack" role that has permissions to operate on three clients, "controller", "network" and "compute1".<br/>
+`bin/orchestra role create openstack --permission controller network compute1`<br/>
+## Client Management
+Besides user authentication, the host machine running orchestra client also need to be authenticated. 
