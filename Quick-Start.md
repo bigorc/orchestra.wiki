@@ -56,4 +56,4 @@ General _ros_ are a kind of _ro_ that uses state machines to manage states. In o
 _Resource objects_ can be nested. The container type of _ro_ is used as a container of other _ros_. The container _ro_ should contain a "resources" attribute. The value of the "resources" attribute should be an array of _ros_.  _Ros_ in a container is usually executed in the sequence they are specified.<br/>
 <br/>
 ## Blocking and Non-blocking
-_Resource objects_ can run in two modes, blocking and non-blocking. When _ros_ contain a "block" attributes whose values are "true", these _ros_ would run in a blocking mode. Otherwise, non-blocking mode.
+_Resource objects_ can run in two modes, blocking and non-blocking. When _ros_ contain "block" attributes whose values are "true", these _ros_ would run in a blocking mode. Otherwise, non-blocking mode.
