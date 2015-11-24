@@ -19,5 +19,9 @@ Create an "openstack" role that has permissions to operate on three clients, "co
 `bin/orchestra role create openstack --permission controller network compute1`<br/>
 ### Get a role
 `bin/orchestra role get openstack`<br/>
+### Add permission to a role
+`bin/orchestra role update openstack --add --permission compute2`<br/>
+### Remove permission from a role
+`bin/orchestra role update openstack --remove --permission compute2`
 ## Client Management
 Besides user authentication, the host machine running orchestra client also need to be authenticated. 
