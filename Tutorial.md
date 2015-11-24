@@ -17,5 +17,7 @@ Orchestra used apache shiro as the authentication framework. The configuration f
 ### Create a role
 Create an "openstack" role that has permissions to operate on three clients, "controller", "network" and "compute1".<br/>
 `bin/orchestra role create openstack --permission controller network compute1`<br/>
+### Get a role
+`bin/orchestra role get openstack`<br/>
 ## Client Management
 Besides user authentication, the host machine running orchestra client also need to be authenticated. 
