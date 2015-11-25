@@ -23,6 +23,9 @@ Create an "openstack" role that has permissions to operate on three clients, "co
 `bin/orchestra role update openstack --add --permission compute2`<br/>
 ### Remove permission from a role
 `bin/orchestra role update openstack --remove --permission compute2`
+## User Role Relationship Management
+### List roles of users
+`bin/orchestra userrole list`
 ## Client Management
 Besides user authentication, the host machine running orchestra client also need to be authenticated. <br/>
 ### Install the current host machine as an orchestra client.
