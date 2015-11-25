@@ -26,6 +26,10 @@ Create an "openstack" role that has permissions to operate on three clients, "co
 ## User Role Relationship Management
 ### List roles of users
 `bin/orchestra userrole list`
+### Add role to a user
+`bin/orchestra userrole add user1 openstack`
+### Remove role from a user
+`bin/orchestra userrole rm user1 openstack`
 ## Client Management
 Besides user authentication, the host machine running orchestra client also need to be authenticated. <br/>
 ### Install the current host machine as an orchestra client.
