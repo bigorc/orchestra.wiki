@@ -19,8 +19,8 @@ The zookeeper servers have to be set up according to the <br/>
 [Zookeeper SSL User Guide](https://cwiki.apache.org/confluence/display/ZOOKEEPER/ZooKeeper+SSL+User+Guide)<br/>
 <br/>
 The next step is to compile orchesra's customized zookeeper authentication provider, and copy the provider's jar and its dependent jar files to zookeeper's lib directory.<br/>
-`ant auth-jar`<br/>
-`cp dist/lib/auth-provider.jar $zookeeper_lib_dir`<br/>
+`ant provider-jar`<br/>
+`cp dist/lib/role-provider.jar $zookeeper_lib_dir`<br/>
 `cp lib/httpclient-4.3.5.jar $zookeeper_lib_dir`<br/>
 `cp lib/shiro-core-1.2.3.jar $zookeeper_lib_dir`<br/>
 ### Configure mysql server
