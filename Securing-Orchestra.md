@@ -3,7 +3,7 @@ Orchestra used Apache Shiro for authentication and authorization. An initial use
 ## Setting initial admin password
 You can add your own default users, roles, permissions etc., or change the default admin password. The password stored in database is encrypted by shiro. Hash algorithm parameters can be changed in the "shiro.ini" file. You can generate the password hash by running,<br/>
 `bin/orchestra encrypt $password`<br/>
-The command has to be run on hosts that the shiro.ini is within classpath, typically on the orchestra server.
+The command has to be run on hosts that the "shiro.ini" is within classpath, typically on the orchestra server.
 ## Server side certificates
 Orchestra server's private key is in "keystore/serverKey.jks", its trust certificates in "keystore/serverTrust.jks". Default passwords are all "password". You can replace the key and certificate with your own, and the settings are in "conf/server.conf".
 ## Client side certificates
