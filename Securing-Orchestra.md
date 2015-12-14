@@ -11,4 +11,7 @@ Orchestra client's private key is stored in "keystore/clientKey.jks", its trust 
 <br/>
 Only users with "admin" role can create and install new clients.
 ## Zookeeper security
-Orchestra uses a customized zookeeper authentication provider to support authentication and authorization based on Shiro roles. To get zookeeper to work with orchestra, you have to follow steps in "Installation guide"
+### Zookeeper server
+Orchestra uses a customized zookeeper authentication provider to support authentication and authorization based on Shiro roles. To get zookeeper to work with orchestra, you have to follow steps in [Installation Guide](https://github.com/bigorc/orchestra/wiki#start-zookeeper-server)
+### Orchestra client side
+Orchestra client need certificates for ssl communication with zookeeper servers. The private key is stored in "keystore/testKeyStore.jks". Certificates are stored in "keystore/testTrustStore.jks". You can change settings in "conf/client.conf".
