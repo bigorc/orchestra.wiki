@@ -10,6 +10,8 @@ Download source files from github<br />
 Some packages are needed to compile and run orchestra. Mysql and Mongodb servers are needed only for the orchestra server.<br/>
 `apt-get install ant openjdk-7-jdk jsvc mysql-server mongodb-server`<br/>
 <br/>
+Download and install Apache IVY library. 
+Download it from here - [apache ivy](http://ant.apache.org/ivy/download.cgi) Copy the jar in your ant lib directory.
 Compile the project<br/>
 `ant compile`<br />
 ### Start zookeeper server
