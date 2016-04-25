@@ -16,7 +16,7 @@ You should see something like this,<br/>
 # Remote Hello World!
 Modified the hello.json file to add a client attribute.<br/>
 `"client": "$clientname"`<br/>
-The value of client attribute must be the name of an installed client. The name of an installed client is its hostname. Make sure you have run `orchestra client install` command on the client machine and the client daemons are running.<br/>
+The value of client attribute must be the name of an installed client. The name of an installed client is its hostname. Make sure you have run `orchestra client install` command on the client machine and the client daemons started.<br/>
 <br/>
 Run hello.json again.<br/>
 `bin/orchestra ro run hello.json`<br/>
