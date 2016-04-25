@@ -12,8 +12,8 @@ Some packages are needed to compile and run orchestra. Mysql and Mongodb servers
 <br/>
 Download and install Apache IVY library. 
 Download it from here - [apache ivy](http://ant.apache.org/ivy/download.cgi) Copy the jar in your ant lib directory.<br/>
-Compile the project<br/>
 <br/>
+Compile the project<br/>
 `ant compile`<br />
 ### Start zookeeper server
 Orchestra uses ssl to secure communication between orchestra hosts(servers and clients) and zookeeper servers. The version of zookeeper server has to be 3.5.1 or above. You can get it from here. <br/>
