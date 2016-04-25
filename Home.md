@@ -15,7 +15,7 @@ Compile the project<br/>
 ### Start zookeeper server
 Orchestra uses ssl to secure communication between orchestra hosts(servers and clients) and zookeeper servers. The version of zookeeper server has to be 3.5.1 or above. You can get it from here. <br/>
 [zookeeper-3.5.1-alpha](http://zookeeper.apache.org/doc/r3.5.1-alpha/)<br/> 
-The zookeeper servers have to be set up according to the <br/>
+Zookeeper servers have to be set up according to the <br/>
 [Zookeeper SSL User Guide](https://cwiki.apache.org/confluence/display/ZOOKEEPER/ZooKeeper+SSL+User+Guide)<br/>
 <br/>
 The next step is to compile orchesra's customized zookeeper authentication provider, and copy the provider's jar and its dependent jar files to zookeeper's lib directory.<br/>
