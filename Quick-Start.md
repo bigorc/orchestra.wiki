@@ -24,7 +24,7 @@ Open stdout.log file on client orchestra.<br/>
 `tailf logs/stdout.log`<br/>
 The output should be similar with the local one.
 # Container and Blocking
-Create a new _ro_, ntp.json.<br/>
+Create a new _ro_, ntp.json. (Replace ntp with chrony for ubuntu 14.04)<br/>
 ```
 {
   "type": "container",
